@@ -1,0 +1,53 @@
+CENTRAL RIGHT TO INFORMATION RULES AND PRACTICAL FILING REFERENCE
+(Compiled strictly from official Government of India notifications and the RTI Act, 2005 as amended up to 18 November 2025)
+
+1. Right to Information Rules, 2012 (Notification G.S.R. 603(E), dated 31 July 2012, Department of Personnel and Training)
+Note: These rules apply to Central Government public authorities. State Governments and other competent authorities may prescribe separate fee rules under sections 27 and 28 of the RTI Act, 2005.
+
+Rule 3. Application Fee and Word Limit.—
+An RTI application under sub-section (1) of section 6 of the RTI Act, 2005 must be accompanied by an application fee of rupees ten (Rs. 10).
+The application should ordinarily not contain more than 500 words, excluding annexures, containing address of the Central Public Information Officer and that of the applicant.
+However, Rule 3 explicitly provides that no application shall be rejected solely on the ground that it contains more than 500 words.
+
+Rule 4. Fees for Providing Information.—
+Under section 4(4) and sections 7(1) and 7(5) of the RTI Act, 2005, fees for providing information are charged as follows:
+(a) Rupees two (Rs. 2) for each page in A-3 or smaller size paper;
+(b) Actual cost or price of a photocopy in large size paper;
+(c) Actual cost or price for samples or models;
+(d) Rupees fifty (Rs. 50) per diskette or floppy;
+(e) Price fixed for a publication or rupees two (Rs. 2) per page of photocopy for extracts from the publication;
+(f) For inspection of records, no fee for the first hour of inspection, and rupees five (Rs. 5) for each subsequent hour or fraction thereof.
+Remember: Under section 7(6) of the RTI Act, 2005, if the public authority fails to comply with the time limits specified in section 7(1), the information must be provided free of charge.
+
+Rule 5. Exemption from Payment of Fee (Below Poverty Line / BPL).—
+No application fee or additional fee shall be charged from a person who is Below Poverty Line (BPL), provided the applicant submits a copy of the valid BPL certificate issued by the appropriate Government along with the application.
+
+2. Right to Information (Term of Office, Salaries, Allowances and Other Terms and Conditions of Service) Rules, 2019 (Notification G.S.R. 810(E), dated 24 October 2019)
+
+Term of Office of Information Commissioners.—
+Following the Right to Information (Amendment) Act, 2019 (24 of 2019), sections 13 and 16 of the RTI Act state that Chief Information Commissioners and Information Commissioners (both Central and State) hold office "for such term as may be prescribed by the Central Government" or until attaining the age of 65 years, whichever is earlier.
+Under Notification G.S.R. 810(E) dated 24 October 2019, the Central Government prescribed a term of three (3) years (or until age 65, whichever is earlier). Officers appointed before the 2019 Amendment Act continue to be governed by the earlier 5-year provisions.
+
+3. Digital Personal Data Protection Act, 2023 Amendment to Section 8(1)(j)
+
+Personal Information Exemption (w.e.f. 13 November 2025).—
+Under section 44 of the Digital Personal Data Protection Act, 2023 (22 of 2023), section 8(1)(j) of the RTI Act, 2005 was substituted (effective 13-11-2025) to read: "(j) information which relates to personal information;".
+Section 8(2) still states that a public authority may allow access to information if public interest in disclosure outweighs the harm to the protected interests.
+
+4. Summary of Statutory Timelines under the RTI Act, 2005
+
+Key RTI Deadlines.—
+- Wrong department transfer (Section 6(3)): Within 5 days from receipt of application.
+- Normal reply by PIO (Section 7(1)): As expeditiously as possible, and within 30 days of receipt.
+- Life or liberty of a person (Section 7(1) proviso): Within 48 hours of receipt.
+- Third-party notice (Section 11(1)): Within 5 days from receipt of request; third party gets 10 days to make a representation; PIO decides within 40 days of receipt of request.
+- Human rights violation by Second Schedule organisation (Section 24(1) proviso): Within 45 days with prior approval of the Information Commission.
+- First Appeal (Section 19(1)): Within 30 days from expiry of the 30-day reply period or from receipt of the PIO's decision (filed before the senior officer / First Appellate Authority).
+- Disposal of First Appeal (Section 19(6)): Within 30 days of receipt (extendable up to 45 days with reasons recorded in writing).
+- Second Appeal (Section 19(3)): Within 90 days from the date the decision should have been made or was actually received (filed before CIC or State Information Commission).
+- Penalty on erring PIO (Section 20(1)): Rs. 250 per day of delay without reasonable cause, up to a maximum of Rs. 25,000.
+
+5. Official Central RTI Online Portal
+
+Filing Online with Central Ministries and Departments.—
+For Central Government Ministries and Departments, citizens can file RTI applications and First Appeals online through the official Government of India RTI Online portal (rtionline.gov.in). State Governments maintain their own respective State RTI portals or accept applications by post or in person as prescribed under their State rules.
